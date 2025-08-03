@@ -17,4 +17,13 @@ This project is a simple Django-based user authentication system that supports *
 ---
 
 ## 📂 Project Structure
+<img width="146" height="284" alt="image" src="https://github.com/user-attachments/assets/b8946a41-d7cd-4220-b3a4-e0e086e78405" />
+## ⚙️ Technologies Used
+
+- Django
+- Python
+- SQLite (Default DB)
+- Bootstrap (For UI)
+- HTML/CSS
+
 
